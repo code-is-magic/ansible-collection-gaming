@@ -31,7 +31,7 @@ below are generated: `make docs-index` rewrites them, and `make lint` fails whil
 - [`plugins/`](plugins/PURPOSE.md): The collection's plugins - the filters that read and write Don't Starve Together's ini and Lua files.
 - [`roles/`](roles/PURPOSE.md): The collection's roles, one directory each.
 - [`tests/`](tests/PURPOSE.md): The collection's unit tests and ansible-test sanity ignores, run by ansible-test.
-- [`tools/`](tools/PURPOSE.md): The host bootstrap (dev.py), the one piece of behaviour copied into every repo.
+- [`tools/`](tools/PURPOSE.md): The host bootstrap (dev.py) and the editor's environments (editor.py), copied into every repo.
 
 <!-- dk:index:end -->
 
