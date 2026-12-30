@@ -11,8 +11,14 @@ uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.0.2] — 2026-12-30
+
 ### Changed
 
+- **R1** Releases now send the same collection archive to GitHub Releases, Ansible Galaxy
+  and OpenArtifact. Each destination can finish independently.
+- **R2** Development checks verify pinned dependency archives and install them offline.
+  The dependency ranges for users in `galaxy.yml` are unchanged.
 - `service_dst_server`: `dst_control.py`, `dst_mods_report.py`, `dst-shard.sh` and `dst-console.sh` are edited for ansible-test's lint; what they do is unchanged. Their checksums are not, so the first deploy after the next release with `dst_apply=true` builds a new image and restarts the control endpoint once. A running game server is not restarted: the deploy reports that a restart applies the new image. Deploy before the next `start`, `update` or `restart`: until then they fail for want of the new image, and `restart` has stopped the server by then.
 - `decky_plugin` and `steamdeck`: the helper scripts are edited the same way. Nothing restarts because of it.
 
